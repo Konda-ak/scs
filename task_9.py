@@ -1,0 +1,6 @@
+print('Enter a,b,c')
+a=float(input())
+b=float(input())
+c=float(input())
+m=max(a,b,c)
+print(m)
